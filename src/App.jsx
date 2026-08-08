@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
-import useToggle from "./UseToggle";
+// import useToggle from "./UseToggle";
+import DarkModeToggle from "./DarkModeToggle"
 // import styled from "styled-components"
 // import {Button} from "react-bootstrap"
 // import {Alert} from "react-bootstrap"
@@ -37,8 +38,8 @@ import useToggle from "./UseToggle";
 //   padding:20px`;
 
 function App() {
-  const [user, setUser] = useState("");
-  const [value,toggleValue]=useToggle(true)
+  // const [user, setUser] = useState("");
+  // const [value,toggleValue]=useToggle(true)
   // const inputRef = useRef(null);
   //   const inputHandler = () => {
   //     console.log(inputRef);
@@ -151,7 +152,8 @@ function App() {
       </div> */}
 
       {/* <UseIdHook/> */}
-      <div>
+      <DarkModeToggle/>
+      {/* <div>
         <button onClick={toggleValue}>Toggle Heading</button>
         <button onClick={()=>toggleValue(false)}>Hide Heading</button>
         <button onClick={()=>toggleValue(true)}>Show Heading</button>
@@ -160,7 +162,7 @@ function App() {
         
         <h1>Custom Hooks in React js</h1>:null
 }
-      </div>
+      </div> */}
     </div>
   );
 }
